@@ -1,0 +1,6 @@
+# User-specific settings (created on first run). Do not share this file.
+yt_transcripts.local.toml
+# Default output directory when you accept the first-run default.
+output/
+__pycache__/
+*.pyc
